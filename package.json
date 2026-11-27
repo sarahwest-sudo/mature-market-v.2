@@ -1,0 +1,17 @@
+{
+  "name": "mature-market",
+  "version": "1.0.0",
+  "description": "Mature Market: a live IA1 business game for one 90-minute lesson.",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
